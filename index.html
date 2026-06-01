@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kayrawastaken — Roblox Builder & Modeller</title>
+  <meta name="description" content="kayrawastaken — Experienced Roblox Builder & Modeller. Browse my recent builds and commission me." />
+
+  <!-- Open Graph (link previews on Discord etc.) -->
+  <meta property="og:title" content="kayrawastaken — Roblox Builder & Modeller" />
+  <meta property="og:description" content="Experienced Roblox Builder & Modeller. Browse my recent builds and commission me." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating nav -->
+  <nav class="nav">
+    <a href="#home" class="nav-link active" data-section="home">HOME</a>
+    <a href="#work" class="nav-link" data-section="work">WORK</a>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="avatar">
+      <img src="assets/images/avatar.jpg" alt="kayrawastaken avatar" onerror="this.style.display='none'; this.parentElement.classList.add('avatar--empty');" />
+    </div>
+
+    <h1 class="hero-name">kayrawastaken</h1>
+    <p class="hero-role">BUILDER &amp; MODELLER</p>
+
+    <div class="badge">
+      <span class="badge-dot"></span>
+      <span>COMMISSIONS OPEN</span>
+    </div>
+
+    <p class="hero-bio">
+      Experienced Roblox Builder &amp; Modeller. I create stud/low poly, simplistic
+      environments and assets that bring games to life.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://discord.com/users/464894225788436522" target="_blank" rel="noopener">→ Commission Me</a>
+      <a class="btn btn-ghost" href="#work">◎ View Work</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num" data-count="50">50+</div>
+        <div class="stat-label">BUILDS</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="10">10+</div>
+        <div class="stat-label">CLIENTS</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="3.5">3.5+</div>
+        <div class="stat-label">YEARS</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- WORK -->
+  <section id="work" class="work">
+    <p class="section-eyebrow">MY WORKS</p>
+    <h2 class="section-title">Recent Work</h2>
+
+    <div id="gallery" class="gallery">
+      <!-- cards injected by main.js -->
+    </div>
+    <p id="gallery-empty" class="gallery-empty" hidden>No projects yet — add some in <code>projects.json</code>.</p>
+  </section>
+
+  <footer class="footer">
+    <span>kayrawastaken</span>
+    <span>© <span id="year"></span></span>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <button class="lightbox-prev" aria-label="Previous">‹</button>
+    <button class="lightbox-next" aria-label="Next">›</button>
+    <div class="lightbox-content"></div>
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

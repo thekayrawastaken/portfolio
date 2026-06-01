@@ -1,0 +1,87 @@
+[
+    {
+    "title": "Island Lobby",
+    "description": "I like this one the most..",
+    "type": "image",
+    "thumbnail": "assets/images/islandlobby.png",
+    "media": "assets/images/islandlobby.png"
+    },
+      {
+    "title": "Oil Derrick",
+    "description": "Stud texture fit it nicely doesnt it?",
+    "type": "image",
+    "thumbnail": "assets/images/oilderrick.png",
+    "media": "assets/images/oilderrick.png"
+  },
+    {
+    "title": "Sci-Fi Buildings",
+    "description": "Guess the theme?",
+    "type": "image",
+    "thumbnail": "assets/images/buildings.png",
+    "media": "assets/images/buildings.png"
+  },
+  {
+    "title": "Tycoon Stuff",
+    "description": "Yeah the theme was indeed medieval.",
+    "type": "image",
+    "thumbnail": "assets/images/tycoonstuff.png",
+    "media": "assets/images/tycoonstuff.png"
+  },
+  {
+    "title": "Small Stud Market",
+    "description": "As colorful as it gets.",
+    "type": "image",
+    "thumbnail": "assets/images/market.png",
+    "media": "assets/images/market.png"
+  },
+    {
+    "title": "Factory",
+    "description": "Was sketch'd by ai, made with hands!",
+    "type": "image",
+    "thumbnail": "assets/images/factorybuilding.png",
+    "media": "assets/images/factorybuilding.png"
+    },
+    {
+    "title": "Noob Spawner Machine",
+    "description": "for the game Noob Crusher Tycoon",
+    "type": "image",
+    "thumbnail": "assets/images/noobmachine.png",
+    "media": "assets/images/noobmachine.png"
+  },
+      {
+    "title": "The house from Studlands!",
+    "description": "Pretty basic..",
+    "type": "image",
+    "thumbnail": "assets/images/villagehouse.png",
+    "media": "assets/images/villagehouse.png"
+  },
+    {
+    "title": "Cauldron",
+    "description": "Again, from the studlands!",
+    "type": "image",
+    "thumbnail": "assets/images/cauldron.png",
+    "media": "assets/images/cauldron.png"
+    },
+  
+      {
+    "title": "Dark Tower Defense Map",
+    "description": "For my own game too!",
+    "type": "image",
+    "thumbnail": "assets/images/voidmap.png",
+    "media": "assets/images/voidmap.png"
+    },
+        {
+    "title": "Park Tower Defense Map!",
+    "description": "For my own game too!",
+    "type": "image",
+    "thumbnail": "assets/images/parkmap.png",
+    "media": "assets/images/parkmap.png"
+    },
+        {
+    "title": "Autumn Tower Defense Map!",
+    "description": "For my own game too!",
+    "type": "image",
+    "thumbnail": "assets/images/autumnmap.png",
+    "media": "assets/images/autumnmap.png"
+    }
+]
